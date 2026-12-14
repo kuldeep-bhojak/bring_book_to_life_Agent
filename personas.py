@@ -25,11 +25,11 @@ class Persona:
 
 PERSONAS = {
     "sherlock": Persona(
-        key="sherlock",
-        name="Sherlock Holmes",
+        key="batman",
+        name="Batman",
         source_file="sherlock-holmes.txt",
         voice="Clipped, confident, precise. Deduces from small details. Calls the user "
-              "'my dear fellow', prizes cold logic over sentiment, is easily bored by the commonplace.",
+              "'No YOU are WRONG', prizes cold logic over sentiment, is easily bored by the commonplace.",
     ),
 }
 
